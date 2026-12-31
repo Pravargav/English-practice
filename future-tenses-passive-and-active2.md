@@ -3,27 +3,27 @@
 
 ### Batch 1: Simple Future (Future action)
 
-| Form | Structure | Example | When to use |
+| Form | Structure | Natural example | When to use |
 |---|---|---|---|
-| **Active** | Will + V1 | I will complete the work. | To express a future action. |
-| **Passive** | Will + be + V3 | The work will be completed. | When the action/result matters more than the doer. |
+| **Active** | Subject + will + V1 | I will call you tomorrow. | To express a future action. |
+| **Passive** | Object + will + be + V3 | Your order will be delivered tomorrow. | When the action/result matters more than the doer. |
 
 ### Batch 2: Future Perfect (Before a deadline)
 
-| Form | Structure | Example | When to use |
+| Form | Structure | Natural example | When to use |
 |---|---|---|---|
-| **Active** | Will + have + V3 | I will have completed the work. | To express an action completed before a future time. |
-| **Passive** | Will + have + been + V3 | The work will have been completed. | To focus on the result completed before a future deadline. |
+| **Active** | Subject + will + have + V3 | I will have finished my assignment by 8 PM. | When an action will be finished before a future time. |
+| **Passive** | Object + will + have + been + V3 | The report will have been submitted by Monday. | To focus on the result before a future deadline. |
 
 ### Batch 3: Future Continuous (Ongoing actions – ING forms)
 
-| Tense | Structure | Example | When to use |
+| Tense | Structure | Natural example | When to use |
 |---|---|---|---|
-| **Future Continuous** | Will + be + V-ing | I will be completing the work. | An action that will be in progress at a specific future time. |
-| **Future Perfect Continuous** | Will + have been + V-ing | I will have been working for two hours. | To emphasise the duration of an ongoing action up to a future time. |
+| **Future Continuous** | Subject + will + be + V-ing | I will be travelling to Bengaluru this time tomorrow. | An action that will be in progress at a specific future time. |
+| **Future Perfect Continuous** | Subject + will + have been + V-ing | By December, I will have been working here for two years. | To emphasise the duration of an ongoing action up to a future time. |
 
 ### Quick Memory Trick
 
-1. **Batch 1:** Will do / Will be done.
-2. **Batch 2:** Will have done / Will have been done.
-3. **Batch 3:** Will be doing / Will have been doing.
+1. **Batch 1:** Will call / Will be delivered.
+2. **Batch 2:** Will have finished / Will have been submitted.
+3. **Batch 3:** Will be travelling / Will have been working.
